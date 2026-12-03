@@ -1,0 +1,30 @@
+# ── 대용량 모델 가중치 (GitHub 100MB 제한) ──
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+!checkpoints/history.json
+
+# ── 생성물 ──
+captions/
+processed/text_embeddings.npy
+inference_result.json
+runs/
+wandb/
+outputs*/
+
+# ── 파이썬 ──
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ── OS / 에디터 ──
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
